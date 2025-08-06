@@ -5,3 +5,6 @@ para comentar una sección de lineas en un código'''
 
 print("Hola Mundo, bienvenido a la UNSIJ")
 print("Taller: Desarrollo web"+ " con Flask")
+
+a = input("costa")
+print("costa", a + '5')
